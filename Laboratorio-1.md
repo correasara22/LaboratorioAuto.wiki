@@ -17,3 +17,6 @@ Aunque DNN tuvo el mejor desempeño, se seleccionaria Random forest para reprodu
 
 Despues de crear una nueva muestra y evaluarlo en random forest se obtiene que el modelo predice todas las muestras en clase M lo cual no tendria sentido ya que el modelo entreno con una base de datos desbalanceada con mas datos Benignos
 Si se modifican las variables en torno a una correlacion entre ellas se puede llegar a evidenciar un mejor resultado
+
+![alt](url)
+<img width="1024" height="768" alt="Diagrama de fujo" src="https://github.com/user-attachments/assets/e2c0ce90-a1c4-434d-b126-99f051ba0681" />
